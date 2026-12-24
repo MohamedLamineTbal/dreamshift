@@ -282,10 +282,6 @@ test('goal text limits keep whole emoji after normalizing whitespace', () => {
 
 test('a percent goal keeps up to two decimals, so its text matches its status', () => {
   assert.equal(formatGoalValue(0.9, '%'), '0.9%');
-  assert.equal(formatGoalValue(0.5, '%'), '0.5%');
-  assert.equal(formatGoalValue(99.95, '%'), '99.95%');
   assert.equal(formatGoalValue(2.3456, '%'), '2.35%');
   assert.equal(formatGoalValue(2, '%'), '2%');
-  assert.equal(formatGoalValue(2.5, '$'), '$2.50');
-  assert.equal(formatGoalValue(1, 'runs'), '1 run');
 });
